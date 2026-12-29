@@ -1,0 +1,10 @@
+exa # this might be replaced with eza now?
+fd-find
+ripgrep
+fzf
+neovim
+zoxide
+zsh
+bat # better cat
+micro # better nano
+most # letter less
